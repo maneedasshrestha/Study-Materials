@@ -1,0 +1,41 @@
+# Editor / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+virtual_environment/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+build/
+.turbo/
+*.tsbuildinfo
+
+# Logs / env
+*.log
+.env
+.env.local
+
+# Files too large for normal GitHub (>100 MB) — upload as Release assets instead
+4th Semester/Instrumentation/Instrumentation II/instru2 god.pdf
+4th Semester/Electromagnetics/Insights on Engineering Electromagnetics.pdf
+4th Semester/Instrumentation/Instrumentation II/old solutiong 68-72.pdf
+
+# Bulk artifacts (regeneratable / redundant)
+*.pkl
+4th Semester/Electromagnetics/Electromagnetism-20240312T150015Z-001.zip
