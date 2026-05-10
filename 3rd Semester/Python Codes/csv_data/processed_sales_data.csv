@@ -1,0 +1,7 @@
+Order_ID,Sales_Region,Region,Order_Date,Quantity,Unit_Price,Sales,Target,Total_Price
+103,East,North America,2023-03-05,8,75,600,1200.0,600
+104,North,North America,2023-04-20,6,60,360,900.0,360
+105,South,North America,2023-05-25,2,120,240,700.0,240
+106,West,North America,2023-06-30,4,90,360,850.0,360
+107,East,North America,2023-07-15,7,80,560,1100.0,560
+108,North,North America,2023-08-20,3,70,210,950.0,210
