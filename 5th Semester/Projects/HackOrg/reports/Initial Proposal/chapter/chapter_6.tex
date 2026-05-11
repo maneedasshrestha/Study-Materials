@@ -1,0 +1,311 @@
+\chapter{System Design and Architecture}
+    \section{Use Case Diagram}
+    The Use Case Diagram of the Hack Org system illustrates the interactions between the primary actors (Participants, Organizers, Judges, and Mentors) and the system functionalities. It covers core activities such as User Registration, Team Formation, Project Submission, QR Code Verification, and Evaluation.
+        \begin{figure}[h]
+        \centering
+            \includegraphics[width=1.0\textwidth]{img/HackOrg_UseCase.png}
+            \caption{Use Case Diagram of Hack Org System}
+        \end{figure}
+    \pagebreak
+    \section{Context Diagram}
+    The Context Diagram shows the top-level picture of the Hack Org system. It depicts the system boundaries and its interactions with external entities such as the GitHub API (for authentication), the Email Service (for notifications), and the various user groups.
+    \begin{figure}[h]
+            \centering
+                \includegraphics[width=1.0\textwidth]{img/HackOrg_Context.png}
+                \caption{Context Diagram of Hack Org System}
+            \end{figure}
+        \section{Data Flow Diagram}
+    The Data Flow Diagram shows the flow of data between the subsystems of the Hack Org platform. It visualizes how participant data moves from registration to the database, how project submissions are routed to judges, and how scoring data is processed to generate leaderboards.
+            \begin{figure}[h]
+            \centering
+                \includegraphics[width=1.0\textwidth]{img/HackOrg_DFD.png}
+                \caption{Data Flow Diagram of Hack Org System}
+            \end{figure}
+    \pagebreak
+    \section{Sequence Diagram}
+    The Sequence Diagram shows the flow of the process in between the subsystems over time. It details specific workflows, such as the sequence of events during a QR-based meal entitlement check or the step-by-step process of a judge evaluating a submitted project.
+            \begin{figure}[h]
+            \centering
+                \includegraphics[width=0.9\textwidth]{img/HackOrg_Sequence.png}
+                \caption{Sequence Diagram of Hack Org System}
+            \end{figure}
+    \pagebreak
+
+     \section{ER Diagram}
+The ER Diagram represents the static structure of the Hack Org system by illustrating the entities involved and the relationships between them. It defines key entities such as User, Hackathon, Team, Project, Judge, QR Code, and Entitlement along with their respective attributes. The diagram highlights how users register for hackathons, form teams, submit projects, and interact with judges during the evaluation process. It also shows the association between participants and QR-based meal entitlement to ensure authorized access. Overall, the ER Diagram provides a clear overview of the database design and data relationships required for efficient storage, retrieval, and management of system information.
+            \begin{figure}[h]
+            \centering
+                \includegraphics[width=1\textwidth]{img/HackOrg_ER.png}
+                \caption{ER Diagram of Hack Org System}
+            \end{figure}
+    \pagebreak
+
+    \section{System Architecture}
+    The Hack Org system follows a three-tier architecture consisting of Presentation Layer, Application Layer, and Data Layer.
+
+    \subsection{Presentation Layer}
+    The presentation layer is built using Next.js with React, providing:
+    \begin{itemize}
+        \item Server-side rendering for improved performance and SEO
+        \item Client-side interactivity for dynamic user interfaces
+        \item Responsive design using Material UI and Tailwind CSS
+        \item Progressive Web App capabilities
+    \end{itemize}
+
+    \subsection{Application Layer}
+    The application layer consists of:
+    \begin{itemize}
+        \item Express.js REST API server
+        \item Next.js API routes for lightweight server operations
+        \item NextAuth.js for authentication management
+        \item Business logic controllers for each resource
+    \end{itemize}
+
+    \subsection{Data Layer}
+    The data layer includes:
+    \begin{itemize}
+        \item PostgreSQL database for persistent storage
+        \item Prisma ORM for type-safe database operations
+        \item Connection pooling for efficient resource management
+    \end{itemize}
+
+    \subsection{External Services}
+    \begin{itemize}
+        \item GitHub OAuth API for participant authentication
+        \item Resend API for email delivery
+        \item Cloud hosting infrastructure
+    \end{itemize}
+
+    \section{Database Schema Overview}
+    The database schema consists of the following main tables:
+    \begin{itemize}
+        \item \textbf{User}: Stores participant profiles and GitHub OAuth data
+        \item \textbf{Admin}: Stores organizer accounts with hashed passwords
+        \item \textbf{Hackathon}: Stores hackathon events with join codes
+        \item \textbf{AdminHackathon}: Junction table for admin-hackathon relationships with roles
+        \item \textbf{Website}: Stores landing page configurations
+        \item \textbf{Registration}: Junction table linking users to hackathons with QR identifiers
+        \item \textbf{Mentor}: Stores mentor profiles linked to hackathons
+        \item \textbf{Project}: Stores project submissions with team information
+        \item \textbf{Entitlement}: Defines entitlement types per hackathon
+        \item \textbf{ParticipantEntitlement}: Tracks entitlement claims with audit trail
+    \end{itemize}
+
+    \pagebreak
+
+    %% ---- Implementation ---- %%
+
+    \section{Technology Stack}
+    The Hack Org system is built using modern web technologies that ensure scalability, maintainability, and performance. The technology stack was chosen based on industry best practices and project requirements.
+
+    \subsection{Frontend Technologies}
+    \begin{itemize}
+        \item \textbf{Next.js 16.1.4}: A React framework that enables server-side rendering, static site generation, and API routes. It provides excellent developer experience and performance optimizations.
+        \item \textbf{React 19}: A JavaScript library for building user interfaces with component-based architecture.
+        \item \textbf{TypeScript}: A typed superset of JavaScript that provides type safety and better developer tooling.
+        \item \textbf{Material UI (MUI)}: A comprehensive React component library that implements Google's Material Design guidelines.
+        \item \textbf{Tailwind CSS}: A utility-first CSS framework for rapid UI development.
+        \item \textbf{NextAuth.js}: Authentication library for Next.js applications supporting OAuth providers.
+    \end{itemize}
+
+    \subsection{Backend Technologies}
+    \begin{itemize}
+        \item \textbf{Node.js}: A JavaScript runtime built on Chrome's V8 engine for building scalable server applications.
+        \item \textbf{Express.js}: A minimal and flexible Node.js web application framework for building RESTful APIs.
+        \item \textbf{Prisma ORM}: A modern database ORM that provides type-safe database access with PostgreSQL.
+        \item \textbf{PostgreSQL}: An open-source relational database known for reliability, feature robustness, and performance.
+        \item \textbf{JWT (JSON Web Tokens)}: For secure authentication and authorization.
+        \item \textbf{bcrypt}: For secure password hashing.
+    \end{itemize}
+
+    \subsection{Third-Party Services}
+    \begin{itemize}
+        \item \textbf{GitHub OAuth}: For user authentication using GitHub accounts.
+        \item \textbf{Resend API}: For automated email delivery.
+        \item \textbf{html5-qrcode}: Library for QR code scanning functionality.
+    \end{itemize}
+
+    \section{Project Structure}
+    The project follows a modular architecture with separate frontend and backend codebases.
+
+    \subsection{Frontend Structure}
+    The frontend is organized into the following key directories:
+    \begin{itemize}
+        \item \texttt{/app}: Contains Next.js App Router pages and API routes
+        \item \texttt{/components}: Reusable React components organized by feature
+        \item \texttt{/contexts}: React Context providers for global state management
+        \item \texttt{/lib}: Utility functions and shared logic
+        \item \texttt{/types}: TypeScript type definitions
+    \end{itemize}
+
+    \subsection{Backend Structure}
+    The backend follows a controller-based architecture:
+    \begin{itemize}
+        \item \texttt{/controllers}: Request handlers for each resource
+        \item \texttt{/routes}: Express route definitions
+        \item \texttt{/prisma}: Database schema and migrations
+        \item \texttt{/config}: Configuration files for external services
+        \item \texttt{/utils}: Helper functions and utilities
+    \end{itemize}
+
+    \section{Database Design}
+    The database schema was designed using Prisma ORM with PostgreSQL as the database. The schema includes the following key entities:
+
+    \subsection{Core Entities}
+    \begin{itemize}
+        \item \textbf{User}: Stores participant information including GitHub OAuth data
+        \item \textbf{Admin}: Stores administrator accounts with hashed passwords
+        \item \textbf{Hackathon}: Represents a hackathon event with join codes
+        \item \textbf{Website}: Stores landing page data for hackathons
+        \item \textbf{Registration}: Junction table for User-Hackathon relationships
+        \item \textbf{Mentor}: Stores mentor information linked to hackathons
+        \item \textbf{Project}: Stores project submissions with team information
+        \item \textbf{Entitlement}: Defines entitlement types (e.g., meals, certificates)
+        \item \textbf{ParticipantEntitlement}: Tracks entitlement claims
+    \end{itemize}
+
+    \subsection{Key Relationships}
+    \begin{itemize}
+        \item Admin-Hackathon: Many-to-many relationship with roles (OWNER/MEMBER)
+        \item User-Registration: One-to-many for participant registrations
+        \item Hackathon-Website: One-to-one for landing pages
+        \item Hackathon-Mentor: One-to-many for mentor assignments
+        \item Registration-Entitlement: One-to-many through ParticipantEntitlement
+    \end{itemize}
+
+    \section{Key Feature Implementations}
+
+    \subsection{Authentication System}
+    The system implements two authentication mechanisms:
+
+    \subsubsection{GitHub OAuth for Participants}
+    Participants authenticate using their GitHub accounts through NextAuth.js. The flow involves:
+    \begin{enumerate}
+        \item User clicks "Sign in with GitHub"
+        \item GitHub OAuth flow redirects user to authorize
+        \item Callback receives authorization code
+        \item System exchanges code for access token
+        \item User profile is fetched and stored in database
+        \item Session is created with JWT token
+    \end{enumerate}
+
+    \subsubsection{Admin Authentication}
+    Administrators authenticate using email and password:
+    \begin{enumerate}
+        \item Admin submits credentials
+        \item Password is verified using bcrypt
+        \item JWT token is generated with admin ID
+        \item Token is returned for subsequent API requests
+    \end{enumerate}
+
+    \subsection{Hackathon Management}
+    The hackathon management system allows organizers to:
+    \begin{itemize}
+        \item Create new hackathons with auto-generated join codes
+        \item Invite team members via join codes
+        \item Manage participant registrations
+        \item Configure entitlements for the event
+    \end{itemize}
+
+    Join codes are 8-character alphanumeric strings generated using a collision-safe algorithm that excludes confusing characters (I, O, 0, 1).
+
+    \subsection{QR-Based Entitlement System}
+    The entitlement verification system is a key feature that streamlines on-ground operations:
+
+    \subsubsection{QR Code Generation}
+    QR identifiers are generated in the format: \texttt{HO-\{hackathonId\}-\{userId\}-\{random\}}
+    \begin{itemize}
+        \item Generated automatically when participant is approved
+        \item Stored in the Registration model
+        \item Displayed on participant dashboard
+    \end{itemize}
+
+    \subsubsection{QR Code Scanning}
+    The scanning implementation uses html5-qrcode library:
+    \begin{itemize}
+        \item Camera selection for multi-camera devices
+        \item Real-time QR detection and decoding
+        \item Immediate participant lookup on scan
+        \item Duplicate claim prevention
+        \item Claim history tracking
+    \end{itemize}
+
+    \subsection{Email Automation}
+    The email system uses Resend API for bulk email delivery:
+    \begin{itemize}
+        \item Recipient list upload (CSV/JSON)
+        \item Email composition with rich text editor
+        \item Live preview before sending
+        \item Bulk sending with progress tracking
+        \item Success/failure reporting
+    \end{itemize}
+
+    \subsection{Mentorship Management}
+    The mentor management feature allows organizers to:
+    \begin{itemize}
+        \item Add mentors with detailed profiles (name, title, bio, expertise)
+        \item Link mentors to specific hackathons
+        \item Display mentor information on public pages
+        \item Manage mentor availability status
+    \end{itemize}
+
+    \subsection{Project Submission}
+    Teams can submit projects through the platform:
+    \begin{itemize}
+        \item Project details (name, description, URLs)
+        \item Team information (team name, members, leader contact)
+        \item Repository and demo links
+        \item Status management (Draft/Submitted)
+    \end{itemize}
+
+    \section{API Design}
+    The backend exposes RESTful APIs organized by resource:
+
+    \subsection{Authentication Endpoints}
+    \begin{itemize}
+        \item \texttt{POST /api/admin/create} - Create admin account
+        \item \texttt{POST /api/admin/login} - Admin login
+        \item \texttt{POST /api/user} - Create/update user (OAuth)
+        \item \texttt{GET /api/user/me} - Get current user
+    \end{itemize}
+
+    \subsection{Hackathon Endpoints}
+    \begin{itemize}
+        \item \texttt{POST /api/hackathon} - Create hackathon
+        \item \texttt{POST /api/hackathon/join} - Join hackathon
+        \item \texttt{GET /api/hackathon/my/:adminId} - Get admin's hackathons
+        \item \texttt{GET /api/hackathon/:id} - Get hackathon details
+    \end{itemize}
+
+    \subsection{Registration Endpoints}
+    \begin{itemize}
+        \item \texttt{POST /api/registration} - Register to hackathon
+        \item \texttt{GET /api/registration/hackathon/:id} - Get registrations
+        \item \texttt{PATCH /api/registration/:id/status} - Update status
+    \end{itemize}
+
+    \subsection{Entitlement Endpoints}
+    \begin{itemize}
+        \item \texttt{POST /api/entitlement} - Create entitlement
+        \item \texttt{POST /api/entitlement/claim} - Claim entitlement
+        \item \texttt{GET /api/entitlement/participant/:qrId} - Get by QR
+    \end{itemize}
+
+    \subsection{Other Endpoints}
+    \begin{itemize}
+        \item \texttt{/api/mentor/*} - Mentor CRUD operations
+        \item \texttt{/api/project/*} - Project management
+        \item \texttt{/api/website/*} - Website builder
+        \item \texttt{/api/mail/send} - Bulk email sending
+        \item \texttt{/api/stats/admin/:id} - Dashboard statistics
+    \end{itemize}
+
+    \section{Security Considerations}
+    \begin{itemize}
+        \item Password hashing using bcrypt with salt rounds of 10
+        \item JWT-based authentication with secure token storage
+        \item CORS configuration to restrict API access
+        \item Role-based access control for hackathon management
+        \item Input validation on all API endpoints
+        \item Secure HTTP-only cookies for session management
+    \end{itemize}

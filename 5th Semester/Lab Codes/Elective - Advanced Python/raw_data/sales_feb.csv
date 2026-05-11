@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,product,quantity,price
+2101,2026-02-02,C002,Laptop,1,45000
+2102,2026-02-04,C003,Smartwatch,1,12000
+2103,2026-02-06,C006,Printer,1,15000
+2104,2026-02-08,C007,Headphones,3,2500
+2105,2026-02-10,C001,Mouse,4,500

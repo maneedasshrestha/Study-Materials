@@ -1,0 +1,9 @@
+[
+  {"customer_id": "C001", "name": "Alice Sharma", "city": "Kathmandu", "email": "alice@example.com"},
+  {"customer_id": "C002", "name": "Bikash Thapa", "city": "Pokhara", "email": "bikash@example.com"},
+  {"customer_id": "C003", "name": "Chandra Lama", "city": "Biratnagar", "email": "chandra@example.com"},
+  {"customer_id": "C004", "name": "Deepa Karki", "city": "Lalitpur", "email": "deepa@example.com"},
+  {"customer_id": "C005", "name": "Eshan Shrestha", "city": "Bhaktapur", "email": "eshan@example.com"},
+  {"customer_id": "C006", "name": "Firoz Khan", "city": "Butwal", "email": "firoz@example.com"},
+  {"customer_id": "C007", "name": "Gita Joshi", "city": "Dharan", "email": "gita@example.com"}
+]

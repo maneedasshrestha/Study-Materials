@@ -1,0 +1,147 @@
+\contentsline {section}{Certificate of Approval}{i}{figure.caption.1}%
+\contentsline {section}{Copyright}{i}{chapter*.2}%
+\contentsline {section}{Acknowledgement}{ii}{chapter*.3}%
+\contentsline {section}{Abstract}{iii}{chapter*.4}%
+\contentsline {section}{Contents}{v}{chapter*.5}%
+\contentsline {section}{List of Figures}{ix}{chapter*.6}%
+\contentsline {section}{List of Symbols and Abbreviation}{x}{chapter*.7}%
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Background Introduction}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Motivation}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Problem Definition}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Goals and Objectives}{3}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Scope and Applications}{3}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Report Organization}{3}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Introduction}{3}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Literature Review}{3}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Feasibility Study}{3}{subsection.1.6.3}%
+\contentsline {subsection}{\numberline {1.6.4}Methodology}{4}{subsection.1.6.4}%
+\contentsline {subsection}{\numberline {1.6.5}Requirement Analysis}{4}{subsection.1.6.5}%
+\contentsline {subsection}{\numberline {1.6.6}System Design and Architecture}{4}{subsection.1.6.6}%
+\contentsline {subsection}{\numberline {1.6.7}Actual Outcome}{4}{subsection.1.6.7}%
+\contentsline {subsection}{\numberline {1.6.8}Conclusion and Future Enhancements}{4}{subsection.1.6.8}%
+\contentsline {chapter}{\numberline {2}Literature Review}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Hackathon Innovation and Design Characteristics}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Socio-Technical Constraints in Hackathons}{5}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Sustaining Post-Event Outcomes and Impact}{6}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Devfolio: A Hackathon Management Platform}{6}{section.2.4}%
+\contentsline {chapter}{\numberline {3}Feasibility Study}{8}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Technical Feasibility}{8}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Operational Feasibility}{8}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Authentication and Team Formation}{8}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Project Tracking and Online Judging}{8}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}QR-Based Digital ID and Entitlement Verification}{9}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Mentorship and Communication Management}{9}{subsection.3.2.4}%
+\contentsline {section}{\numberline {3.3}Economic Feasibility}{9}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Scheduling Feasibility}{9}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Methodology}{10}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Agile as Software Development Model}{10}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Asana as Kanban Board}{11}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Project Plan}{11}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Sprint}{11}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}WIKKI}{11}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Iteration1}{11}{subsection.4.2.4}%
+\contentsline {subsection}{\numberline {4.2.5}Iteration2}{11}{subsection.4.2.5}%
+\contentsline {section}{\numberline {4.3}Overall Phase Followed}{11}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Planning Phase}{12}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Development Phase}{12}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Integration}{12}{subsection.4.3.3}%
+\contentsline {section}{\numberline {4.4}Task Workflow}{13}{section.4.4}%
+\contentsline {chapter}{\numberline {5}Requirement Analysis}{14}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Software Requirement}{14}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Hardware Requirement}{14}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Functional Requirement}{14}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Non-Functional Requirement}{15}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Reliability}{15}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Maintainability}{15}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Performance}{15}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}Scalability}{15}{subsection.5.4.4}%
+\contentsline {chapter}{\numberline {6}System Design and Architecture}{16}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Use Case Diagram}{16}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Context Diagram}{17}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Data Flow Diagram}{17}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Sequence Diagram}{18}{section.6.4}%
+\contentsline {section}{\numberline {6.5}ER Diagram}{19}{section.6.5}%
+\contentsline {section}{\numberline {6.6}System Architecture}{20}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}Presentation Layer}{20}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {6.6.2}Application Layer}{20}{subsection.6.6.2}%
+\contentsline {subsection}{\numberline {6.6.3}Data Layer}{20}{subsection.6.6.3}%
+\contentsline {subsection}{\numberline {6.6.4}External Services}{20}{subsection.6.6.4}%
+\contentsline {section}{\numberline {6.7}Database Schema Overview}{21}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Technology Stack}{22}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}Frontend Technologies}{22}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}Backend Technologies}{22}{subsection.6.8.2}%
+\contentsline {subsection}{\numberline {6.8.3}Third-Party Services}{22}{subsection.6.8.3}%
+\contentsline {section}{\numberline {6.9}Project Structure}{23}{section.6.9}%
+\contentsline {subsection}{\numberline {6.9.1}Frontend Structure}{23}{subsection.6.9.1}%
+\contentsline {subsection}{\numberline {6.9.2}Backend Structure}{23}{subsection.6.9.2}%
+\contentsline {section}{\numberline {6.10}Database Design}{23}{section.6.10}%
+\contentsline {subsection}{\numberline {6.10.1}Core Entities}{23}{subsection.6.10.1}%
+\contentsline {subsection}{\numberline {6.10.2}Key Relationships}{24}{subsection.6.10.2}%
+\contentsline {section}{\numberline {6.11}Key Feature Implementations}{24}{section.6.11}%
+\contentsline {subsection}{\numberline {6.11.1}Authentication System}{24}{subsection.6.11.1}%
+\contentsline {subsubsection}{GitHub OAuth for Participants}{24}{section*.16}%
+\contentsline {subsubsection}{Admin Authentication}{24}{section*.17}%
+\contentsline {subsection}{\numberline {6.11.2}Hackathon Management}{25}{subsection.6.11.2}%
+\contentsline {subsection}{\numberline {6.11.3}QR-Based Entitlement System}{25}{subsection.6.11.3}%
+\contentsline {subsubsection}{QR Code Generation}{25}{section*.18}%
+\contentsline {subsubsection}{QR Code Scanning}{25}{section*.19}%
+\contentsline {subsection}{\numberline {6.11.4}Email Automation}{25}{subsection.6.11.4}%
+\contentsline {subsection}{\numberline {6.11.5}Mentorship Management}{26}{subsection.6.11.5}%
+\contentsline {subsection}{\numberline {6.11.6}Project Submission}{26}{subsection.6.11.6}%
+\contentsline {section}{\numberline {6.12}API Design}{26}{section.6.12}%
+\contentsline {subsection}{\numberline {6.12.1}Authentication Endpoints}{26}{subsection.6.12.1}%
+\contentsline {subsection}{\numberline {6.12.2}Hackathon Endpoints}{26}{subsection.6.12.2}%
+\contentsline {subsection}{\numberline {6.12.3}Registration Endpoints}{26}{subsection.6.12.3}%
+\contentsline {subsection}{\numberline {6.12.4}Entitlement Endpoints}{27}{subsection.6.12.4}%
+\contentsline {subsection}{\numberline {6.12.5}Other Endpoints}{27}{subsection.6.12.5}%
+\contentsline {section}{\numberline {6.13}Security Considerations}{27}{section.6.13}%
+\contentsline {chapter}{\numberline {7}Actual Outcome}{28}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Testing Methodology}{28}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Testing Tools}{28}{subsection.7.1.1}%
+\contentsline {section}{\numberline {7.2}Unit Testing}{28}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Backend Unit Tests}{28}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Frontend Component Tests}{29}{subsection.7.2.2}%
+\contentsline {section}{\numberline {7.3}Integration Testing}{29}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Authentication Flow Testing}{29}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Hackathon Management Testing}{29}{subsection.7.3.2}%
+\contentsline {subsection}{\numberline {7.3.3}Registration System Testing}{29}{subsection.7.3.3}%
+\contentsline {subsection}{\numberline {7.3.4}Entitlement System Testing}{30}{subsection.7.3.4}%
+\contentsline {subsection}{\numberline {7.3.5}Email System Testing}{30}{subsection.7.3.5}%
+\contentsline {section}{\numberline {7.4}User Acceptance Testing}{30}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Test Scenarios}{30}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}Usability Feedback}{30}{subsection.7.4.2}%
+\contentsline {section}{\numberline {7.5}Performance Testing}{31}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Response Time Measurements}{31}{subsection.7.5.1}%
+\contentsline {section}{\numberline {7.6}Bug Tracking and Resolution}{31}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Test Summary}{31}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Overview of Outcomes}{32}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Expected vs. Achieved Outcomes}{32}{section.7.9}%
+\contentsline {subsection}{\numberline {7.9.1}E.1: Landing Page}{32}{subsection.7.9.1}%
+\contentsline {subsection}{\numberline {7.9.2}E.2: User Authentication}{32}{subsection.7.9.2}%
+\contentsline {subsection}{\numberline {7.9.3}E.3: Team Formation}{32}{subsection.7.9.3}%
+\contentsline {subsection}{\numberline {7.9.4}E.4: Project Submission}{33}{subsection.7.9.4}%
+\contentsline {subsection}{\numberline {7.9.5}E.5: Organizer Configuration}{33}{subsection.7.9.5}%
+\contentsline {subsection}{\numberline {7.9.6}E.6: Online Judging Platform}{34}{subsection.7.9.6}%
+\contentsline {subsection}{\numberline {7.9.7}E.7: Digital ID with QR Code}{34}{subsection.7.9.7}%
+\contentsline {subsection}{\numberline {7.9.8}E.8: QR Code Verification}{34}{subsection.7.9.8}%
+\contentsline {subsection}{\numberline {7.9.9}E.9: Certificate Generation}{35}{subsection.7.9.9}%
+\contentsline {section}{\numberline {7.10}Feature Implementation Summary}{35}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Additional Features Implemented}{35}{section.7.11}%
+\contentsline {section}{\numberline {7.12}Key Achievements}{36}{section.7.12}%
+\contentsline {section}{\numberline {7.13}Lessons Learned}{36}{section.7.13}%
+\contentsline {chapter}{\numberline {8}Conclusion and Future Enhancements}{37}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Conclusion}{37}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Summary of Achievements}{37}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Technical Accomplishments}{37}{subsection.8.1.2}%
+\contentsline {subsection}{\numberline {8.1.3}Impact}{38}{subsection.8.1.3}%
+\contentsline {section}{\numberline {8.2}Future Enhancements}{38}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Online Judging Platform}{38}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}Enhanced Team Formation}{38}{subsection.8.2.2}%
+\contentsline {subsection}{\numberline {8.2.3}Automated Certificate Generation}{39}{subsection.8.2.3}%
+\contentsline {subsection}{\numberline {8.2.4}Real-Time Updates}{39}{subsection.8.2.4}%
+\contentsline {subsection}{\numberline {8.2.5}Public Itinerary Management}{39}{subsection.8.2.5}%
+\contentsline {subsection}{\numberline {8.2.6}Mobile Application}{40}{subsection.8.2.6}%
+\contentsline {subsection}{\numberline {8.2.7}Analytics and Reporting}{40}{subsection.8.2.7}%
+\contentsline {subsection}{\numberline {8.2.8}Integration Capabilities}{40}{subsection.8.2.8}%
+\contentsline {section}{\numberline {8.3}Final Remarks}{40}{section.8.3}%

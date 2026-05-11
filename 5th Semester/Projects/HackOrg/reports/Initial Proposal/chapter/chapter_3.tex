@@ -1,0 +1,27 @@
+\chapter{Feasibility Study}
+
+\section{Technical Feasibility}
+Hack Org is developed using a modern, scalable, and industry-adopted technology stack, making the system technically feasible. The frontend of the application is implemented using Next.js, which enables server-side rendering and efficient client-side interactions. Next.js also provides partial backend capabilities through API routes, which are used for lightweight server-side operations. For core backend functionalities such as authentication management, project evaluation workflows, mentorship handling, email automation, and QR-based verification, Express.js is used to build RESTful APIs. Data persistence is handled using PostgreSQL, a reliable and open-source relational database system known for its robustness, transactional integrity, and scalability. The selected technologies are well-supported by extensive developer communities and documentation, reducing implementation risk. Since the system does not rely on specialized hardware and can be deployed on standard cloud infrastructure, Hack Org is technically feasible.
+
+\section{Operational Feasibility}
+Hack Org is designed to be operationally efficient and user-friendly for all stakeholders involved in a hackathon. The system operates as a web-based platform accessible through standard browsers, eliminating the need for additional software installations.
+
+The main operational components of the system are:
+
+\subsection{Authentication and Team Formation}
+Participants authenticate using GitHub OAuth, enabling secure and seamless login. Team formation, member management, and repository linking are handled within the platform, reducing manual verification and coordination efforts for organizers.
+
+\subsection{Project Tracking and Online Judging}
+Participants submit and update project details through a centralized dashboard. Judges evaluate projects using an online judging interface with configurable rubrics, and scores are processed automatically to generate leaderboards. This ensures transparency and consistency in the evaluation process.
+
+\subsection{QR-Based Digital ID and Entitlement Verification}
+Each registered participant is issued a digital ID containing a QR code. This QR code can be scanned to verify identity and entitlement for event access, attendance tracking, and resource distribution, significantly reducing operational delays during on-ground events.
+
+\subsection{Mentorship and Communication Management}
+Mentorship management allows organizers to assign mentors to teams and schedule sessions efficiently. Automated email notifications are used for announcements, reminders, and result dissemination, ensuring timely and consistent communication throughout the event. By consolidating all operational workflows into a single platform, Hack Org minimizes manual intervention and operational complexity, making it operationally feasible for hackathons of various scales.
+
+\section{Economic Feasibility}
+Hack Org is economically feasible as it utilizes open-source technologies such as Next.js, Express.js, and PostgreSQL, which do not incur licensing costs. The system can be hosted on cost-effective cloud platforms with scalable pricing models, allowing organizers to manage expenses based on event size. Additionally, automation of processes such as communication, judging, verification, and certificate generation reduces the need for administrative manpower and physical resources. As a result, the overall development and operational costs are minimal compared to the benefits provided, making the system economically viable.
+
+\section{Scheduling Feasibility}
+The development of Hack Org follows a modular and iterative development approach. Initial phases focus on core functionalities including user authentication, team formation, and project submission. Subsequent phases involve implementation of advanced modules such as online judging, QR-based verification, mentorship management, and certificate automation.

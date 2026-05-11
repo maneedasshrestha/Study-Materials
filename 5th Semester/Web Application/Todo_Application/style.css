@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+.container {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+#todo-form{
+    display: flex;
+}
+input[type="text"] {
+    width: 70%;
+    padding: 8px;
+    margin-right: 8px;
+    border-radius: 8px;
+}
+button {
+    padding: 8px 16px;
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 1ms all ease-in-out;
+    font-weight: 600;
+}
+button:hover{
+    background-color: white;
+    color: black;
+    border: black 1px solid;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: black 1px solid;
+    border-radius: 8px;
+    margin-top: 10px;
+}

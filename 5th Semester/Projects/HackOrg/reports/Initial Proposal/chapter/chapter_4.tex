@@ -1,0 +1,59 @@
+\chapter{Methodology}
+	\section{Agile as Software Development Model}
+	Building a comprehensive web application for Hack Org system involves complex interactions between users, databases, and real-time updates. Implementing the entire system monolithically was a challenge, as user requirements for event management often evolve. Therefore, the Agile model was used as the Software Development model. This facilitated us to start the project by building a Minimum Viable Product (MVP) focusing on core registration features, and then launching it as a beta version. This iterative approach helped us visualize the project's trajectory and identify which modules (e.g., team formation or judging) required refinement or bug fixes.\\
+	\begin{figure}[h]
+		\centering
+			\includegraphics[width=0.8\textwidth]{img/agilem.png}
+			\caption{Agile Model applied to Web Development}    
+		\end{figure}
+
+	\break
+	\section{Asana as Kanban Board}
+	Asana was used as Kanban Board to organize, distribute, manage and track all the works and tasks assigned to the frontend and backend developers of our team.  All the tasks—from database schema design to UI component creation—as well as meeting minutes were recorded in Asana.\\
+	The Project was managed in asana in five sessions:
+		\subsection{Project Plan}
+			Planning for the web architecture was done in detail in this session. All the API endpoints to be created, frontend pages to be designed, deadlines, and dependencies were recorded here. Tasks were linked to the respective iteration session by the assigned member.
+
+		\subsection{Sprint}
+			The active development tasks (e.g., "Design Login Page", "Create User API") were tracked here. It monitored tasks currently in progress, tasks in code review, and completed tasks.
+
+		\subsection{WIKKI}
+			Utility tasks and documentation useful for the team but unrelated to specific code features were listed here. For example: API documentation links, UI color palettes, and server deployment guidelines were listed here.
+		\subsection{Iteration1}
+	Everything related to the first iteration (MVP) of our project was recorded here, focusing on User Authentication and Participant Registration modules.
+		\subsection{Iteration2}
+			Everything related to the second iteration was recorded here, focusing on the Judging Dashboard, Team Formation logic, and Leaderboard integration.
+	\section{Overall Phase Followed}
+	The overall project has been completed in three main phases which are:
+	\begin{enumerate}
+		\item Planning Phase
+		\item Development Phase
+		\item Integration and Deployment
+	\end{enumerate}
+	\subsection{Planning Phase}
+	In the planning phase, the system architecture, database schema, and user interface wireframes were discussed, and decisions were documented for further procedures.\\
+	First, the project was divided into four main modules:
+	\begin{enumerate}
+		\item User Authentication (Auth)
+		\item Dashboard and Registration
+		\item Team Management Logic
+    	\item Judging and Scoring System
+	\end{enumerate}
+    These parts were then assigned to project members who studied the necessary libraries (e.g., React, Node.js) for their respective parts.
+	\subsection{Development Phase}
+	In this phase, the divided modules were coded and developed. The frontend components were built using React, and the backend API endpoints were created using Node.js. Each API was tested separately using Postman.
+	\subsection{Integration}
+	In this phase, the frontend was connected to the backend APIs. The modules were integrated to form a complete system, and integration testing was performed to ensure data flowed correctly from the registration form to the judge's dashboard.\pagebreak
+	\section{Task Workflow}
+	Each task of every session was done and recorded in a procedural manner, and the source code was version-controlled and stored in GitLab.\\
+	The workflow of the tasks followed these steps:
+
+	\begin{enumerate}
+		\item Get task assigned in Asana (e.g., "Create API for Team Creation")
+
+		\item Create an issue in GitLab for the specific feature or bug fix
+		\item Create a corresponding feature branch in GitLab and fetch the branch to the local environment
+		\item Checkout to the branch and write the code for the assigned feature
+		\item Commit changes and push the code to GitLab
+		\item Create a Merge Request and mark the task assigned in Asana to: Done
+	\end{enumerate}
