@@ -1,0 +1,310 @@
+% =====================================================================
+%  Software Requirements Specification (SRS)
+%  Project : Virtual Classroom System
+%  Format  : Based on the provided SRS template (srs_template.pdf)
+% =====================================================================
+\documentclass[12pt,a4paper]{article}
+
+% ------------------------- Packages ----------------------------------
+\usepackage[a4paper,margin=1in,headheight=15pt]{geometry}
+\usepackage{amssymb}            % \square for checkbox-style bullets
+\usepackage{enumitem}           % list customisation
+\usepackage{fancyhdr}           % running headers
+\usepackage{titlesec}           % section title styling
+\usepackage{array}              % title-page info table
+\usepackage[hidelinks,colorlinks=true,linkcolor=blue]{hyperref}
+
+% ------------------------- Header / Footer ---------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Virtual Classroom System}
+\fancyhead[R]{Software Requirements Specification}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% ------------------------- Section styling ---------------------------
+% Sections are numbered in the Contents but displayed in the body as
+% upper-case headings with a rule beneath them (template style).
+\titleformat{\section}
+  {\large\bfseries}{}{0pt}{\MakeUppercase}
+  [{\vspace{-0.6em}\rule{\linewidth}{0.4pt}}]
+\titleformat{\subsection}
+  {\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.4em}{1em}
+\titlespacing*{\subsection}{0pt}{1em}{0.5em}
+
+% Checkbox-style list used throughout the template
+\newenvironment{checklist}
+  {\begin{itemize}[label=\textbullet,leftmargin=2em,itemsep=0.4em]}
+  {\end{itemize}}
+
+\begin{document}
+
+% =====================================================================
+%  TITLE PAGE
+% =====================================================================
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+
+  {\Huge\bfseries Software Requirements\\[0.3em] Specification (SRS)\par}
+
+  \vspace{2cm}
+  {\Large Virtual Classroom System\par}
+
+  \vspace{2.5cm}
+  \begin{tabular}{>{\bfseries}l l}
+    Category:    & Web Application \\[0.4em]
+    Date:        & June 11, 2026 \\[0.4em]
+    Prepared by: & Manee Das Shrestha \\[0.4em]
+    Institution: & Khwopa College of Engineering\\
+  \end{tabular}
+
+  \vfill
+\end{titlepage}
+
+% =====================================================================
+%  TABLE OF CONTENTS
+% =====================================================================
+\pagenumbering{roman}
+\tableofcontents
+\newpage
+\pagenumbering{arabic}
+
+% =====================================================================
+%  1. CATEGORY
+% =====================================================================
+\section{Category}
+\textbf{Category:} Web Application
+
+% =====================================================================
+%  2. PURPOSE
+% =====================================================================
+\section{Purpose}
+The purpose of developing the \emph{``Virtual Classroom System''} is to
+keep students and teachers connected through a virtual platform even
+when they cannot reach the physical platform (e.g.\ a university or
+college campus). The system delivers lectures, stores academic records,
+and facilitates assessments remotely, so that the teaching--learning
+process continues without interruption regardless of distance, weather,
+or other physical constraints.
+
+% =====================================================================
+%  3. SCOPE
+% =====================================================================
+\section{Scope}
+The system integrates the benefits of a physical classroom with the
+convenience of a ``no physical-bar'' virtual learning environment,
+minus the commuting hazards and expenses. It covers the complete
+academic workflow of an institution --- course enrollment, lecture
+delivery (live and recorded), attendance, assignments, examinations and
+results, notices, and a digital library --- within a single web
+application accessible from any modern browser.
+
+The system provides a means of collaborative learning for students and
+also promotes distance learning, adding flexibility to the existing
+learning-platform structure. It is limited to academic activities of
+registered users of the institution; it does not handle fee payment,
+payroll, or other administrative finance operations.
+
+% =====================================================================
+%  4. INTRODUCTION
+% =====================================================================
+\section{Introduction}
+Introduction contains the following sub-categories.
+
+\subsection{Existing System}
+The present system is a manual or, at best, a semi-automated system.
+A manual system involves paperwork in the form of maintaining various
+files and registers, and students must be physically present to attend
+classes. Maintaining critical information in files and manuals is risky
+and tedious, and the information is difficult to share and search.
+
+A manual system has the following disadvantages:
+\begin{checklist}
+  \item It is a limited system and is less user-friendly.
+  \item Searching for particular information is critical and
+        time-consuming.
+  \item Students can learn a course only inside the classroom; missed
+        lectures cannot be recovered.
+  \item Students must bear significant travel time and cost to use the
+        system.
+  \item Conducting examinations and compiling results is a tedious
+        process.
+  \item Information is stored in the form of paper files, so only
+        limited sharing is possible.
+  \item The manual system gives less security for stored data; data may
+        be lost due to mismanagement.
+\end{checklist}
+
+\subsection{Proposed System}
+The proposed Virtual Classroom System is a web application that aims to
+give the student an experience equal to, or better than, the one found
+in a traditional classroom. All records are stored in a centralized,
+secure database; lectures can be attended live or replayed later; and
+students, teachers, and the administration interact through a single
+platform from anywhere with an Internet connection.
+
+The system, after careful analysis, has been identified to be presented
+with the following modules:
+\begin{checklist}
+  \item \textbf{Authentication:} Access to the application is provided
+        only to registered members through a valid user ID and
+        password.
+  \item \textbf{Student Registration:} The admin can register a student
+        for a specific program and manage user accounts.
+  \item \textbf{Video Lectures:} Students can watch and listen to
+        classroom sessions repeatedly; lectures are uploaded by the
+        teacher and may also be streamed live at the scheduled time.
+  \item \textbf{Attendance:} Maintains the attendance of students for
+        each class, viewable by students, teachers, and the
+        administration.
+  \item \textbf{Result:} Students can obtain their results through the
+        web application; teachers compile and publish them online.
+  \item \textbf{Activities for Students:} Teachers can upload
+        assignments and multimedia material which students can download
+        and study whenever required.
+  \item \textbf{Record Storage:} User information and academic records
+        are stored in a centralized database maintained by the system.
+  \item \textbf{Administration Access:} The administration can monitor
+        student records, post notices, and oversee overall system
+        usage.
+  \item \textbf{Library:} A document and media library provides helping
+        material for active learning.
+\end{checklist}
+
+% =====================================================================
+%  5. ADVANTAGES
+% =====================================================================
+\section{Advantages}
+Defines the advantages of the system in every perspective.
+
+\subsection{Advantages for Students}
+Advantages for the students are explained below:
+\begin{checklist}
+  \item \textbf{Time and Cost Saving:} Advantages primarily concern
+        access, time, and cost factors compared to those incurred from
+        attending a traditional, physical classroom.
+  \item \textbf{No Traveling Required:} Virtual classrooms remove the
+        need to travel to attend lectures.
+  \item \textbf{Education at the Doorstep:} The system is a platform
+        that delivers education at the student's doorstep.
+  \item \textbf{Learn at Own Pace:} Recorded lectures and the digital
+        library let students revise difficult topics as many times as
+        needed.
+\end{checklist}
+
+\subsection{Advantages for Faculty / Administration}
+Advantages for the teachers and the administration are explained below:
+\begin{checklist}
+  \item \textbf{Flexibility for Teachers:} Working part-time becomes
+        possible because of the flexible nature of the virtual
+        classroom.
+  \item \textbf{Effective Communication:} Teachers have time to respond
+        to student communications, which gives them the chance to
+        construct the best possible response to each student.
+  \item \textbf{Independent of Location:} Teachers are not required to
+        work from an office or classroom; lessons can be organized and
+        delivered from anywhere with a computer and an Internet
+        connection.
+  \item \textbf{Centralized Administration:} The administration can
+        manage users, records, and notices from a single dashboard
+        instead of scattered paper registers.
+\end{checklist}
+
+% =====================================================================
+%  6. FUNCTIONAL REQUIREMENTS
+% =====================================================================
+\section{Functional Requirements}
+``Functional requirements describe what a system should do.''
+
+Functional requirements of our system are explained below:
+\begin{checklist}
+  \item Users must have a valid user ID and password to log in, thus
+        creating their individual profiles.
+  \item The administration can register new teachers and manage user
+        accounts.
+  \item Students can choose and enroll in courses.
+  \item Students can attend lectures either at the scheduled time or
+        view recorded lectures later.
+  \item A video-lecture facility (upload and playback) is available for
+        the students.
+  \item Students can check their attendance, results, and assignments.
+  \item Faculty can take lectures, upload assignments and
+        announcements, compile results, and upload lectures and other
+        material in various formats (videos, presentations, documents,
+        etc.).
+  \item A notice-board facility is available for students from the
+        administration and teachers, and for teachers from the
+        administration.
+  \item Forms and guidance are available for students regarding any
+        query, and students can send applications to the administration.
+  \item A discussion platform allows queries and suggestions to be
+        posted by both students and teachers.
+  \item A documents and media library supports the active learning of a
+        student.
+  \item The administration can post banners for upcoming events.
+\end{checklist}
+
+% =====================================================================
+%  7. NON-FUNCTIONAL REQUIREMENTS
+% =====================================================================
+\section{Non-Functional Requirements}
+Requirements that specify criteria that can be used to judge the
+operation of a system are called non-functional requirements.
+
+Non-functional requirements of our system are mentioned below:
+\begin{checklist}
+  \item \textbf{Security:} Secure access to confidential data (user
+        details); passwords are stored and transmitted securely.
+  \item \textbf{Availability:} Maximum availability (high uptime) so
+        that lectures and records are accessible at any time.
+  \item \textbf{Performance:} Better component design to maintain
+        efficiency at peak load (e.g.\ during live lectures and result
+        publication).
+  \item \textbf{Extensibility:} A flexible, service-based architecture
+        is highly desirable for future extension.
+  \item \textbf{Access Control:} The teacher-registration facility is
+        accessible by the administration only; each role sees only its
+        authorized options.
+  \item \textbf{Usability:} A simple, consistent web interface usable
+        by students and teachers with basic computer skills.
+\end{checklist}
+
+% =====================================================================
+%  8. SOFTWARE TOOLS
+% =====================================================================
+\section{Software Tools}
+\begin{description}[leftmargin=0pt,itemsep=0.3em]
+  \item[Database Server:] Microsoft SQL Server 2012
+  \item[Client:] Microsoft Internet Explorer / Edge, Chrome, Firefox,
+        or any modern web browser
+  \item[Development Tools:] Microsoft Visual Studio 2013
+  \item[Programming Language:] C\#.NET
+  \item[Framework:] ASP.NET
+\end{description}
+
+% =====================================================================
+%  9. DEPLOYMENT
+% =====================================================================
+\section{Deployment}
+\begin{description}[leftmargin=0pt,itemsep=0.3em]
+  \item[Operating System (Server):] Windows Server / Linux / UNIX
+  \item[Hosting:] On-premise institutional server or cloud hosting
+        (e.g.\ AWS, Azure)
+  \item[Web Server:] Microsoft IIS
+\end{description}
+
+% =====================================================================
+%  10. HARDWARE SPECIFICATION
+% =====================================================================
+\section{Hardware Specification}
+\begin{description}[leftmargin=0pt,itemsep=0.3em]
+  \item[Processor:] Intel Core i5 or equivalent
+  \item[RAM:] 4 GB minimum
+  \item[Hard Disk:] 500 GB (additional storage for recorded lectures
+        and media as required)
+  \item[Network:] Broadband Internet connection
+\end{description}
+
+\end{document}
